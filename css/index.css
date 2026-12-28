@@ -9,10 +9,12 @@ html{
 }
 #nameH1{
     padding-top: 2vh;
-    font-size: 140px;
+    font-size: clamp(44px, 13vw, 140px);
+    line-height: 1.1;
     margin: 0;
 }
-#header h3{
+#tagline{
+    font-size: clamp(26px, 6vw, 50px);
     padding-top: 0;
     margin: 0;
 }
@@ -34,9 +36,13 @@ html{
     text-align: center;
 }
 #contactInfo i{
-    color: rgb(239, 89, 57); 
-    font-size: 100px;
+    color: rgb(239, 89, 57);
+    font-size: clamp(64px, 18vw, 100px);
     margin: 0 10px 0 10px;
+}
+#contactInfo a:focus-visible{
+    outline: 3px solid #f3f0e2;
+    outline-offset: 4px;
 }
 #certifications {
     /* position: fixed;
@@ -51,22 +57,21 @@ html{
 a {text-decoration: none;}
 #certifications img {
     width: 13%;
+    height: auto;
 }
 
 #certifications .need-padding {
     width: 11% !important;
 }
 
-@media only screen and (max-device-width: 480px) {
+@media only screen and (max-width: 480px) {
     #nameH1{
-        padding-top: 10vh;
-        font-size: 100px;
-        margin: 0;
-    }
-    #contactInfo i{
-        margin: 0 20px 0 20px;
+        padding-top: 6vh;
     }
     #certifications img {
         width: 30%;
+    }
+    #certifications .need-padding {
+        width: 26% !important;
     }
 }
