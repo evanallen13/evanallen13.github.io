@@ -38,7 +38,7 @@ With a strong background in **DevOps, GitHub, and Cloud Engineering**, I special
 ---
 
 ## 🔄 Migration & CI/CD Optimization  
-✔ Led the migration of **10,000+ repositories** from **Azure DevOps, GitLab, Bitbucket, and SVN** to GitHub.  
+✔ Led the migration of **150,000+ repositories** from **GitHub Enterprise Server, Azure DevOps, GitLab, Bitbucket, and SVN** to GitHub.  
 ✔ Developed & optimized **CI/CD pipelines** using **GitHub Actions & Azure DevOps** to enhance **automation, security, and release cycles**.  
 
 ---
@@ -49,10 +49,16 @@ With a strong background in **DevOps, GitHub, and Cloud Engineering**, I special
 
 ---
 
+## 🤖 AI & Agents  
+✔ Build **MCP servers and RAG agents** that automate GitHub administration and migration work.  
+✔ Projects: [OctoPy](https://github.com/evanallen13/Octo-Py), [Beskar](https://github.com/Mandoa-Labs/beskar), [BM25 Search](https://github.com/Mandoa-Labs/BM-25-Search).  
+
+---
+
 ## 🛠 Tech Stack & Focus Areas  
 🚀 **GitHub Actions, Advanced Security, Codespaces**  
 ⚙️ **CI/CD, DevOps, Azure, Kubernetes**  
-💻 **.NET, SQL, JavaScript, TypeScript**  
+💻 **Python, Rust, .NET, SQL, TypeScript**  
 ☁️ **Cloud Migrations & Automation**  
 
 ---
