@@ -27,7 +27,7 @@ With a strong background in **DevOps, GitHub, and Cloud Engineering**, I special
 ---
 
 ## 👨‍🏫 Trainer & Enablement Lead  
-✔ Delivered **GitHub training** for **500+ developers & administrators** on:  
+✔ Delivered **GitHub training** for **5,000+ developers & administrators** on:  
    - **GitHub Administration**  
    - **GitHub Actions (Fundamentals & Intermediate)**  
    - **GitHub Advanced Security**  
@@ -38,7 +38,7 @@ With a strong background in **DevOps, GitHub, and Cloud Engineering**, I special
 ---
 
 ## 🔄 Migration & CI/CD Optimization  
-✔ Led the migration of **150,000+ repositories** from **GitHub Enterprise Server, Azure DevOps, GitLab, Bitbucket, and SVN** to GitHub.  
+✔ Led the migration of **150,000 repositories and 15,000 pipelines** from **Azure DevOps, GitLab, Bitbucket, SVN, and Jenkins** to GitHub.  
 ✔ Developed & optimized **CI/CD pipelines** using **GitHub Actions & Azure DevOps** to enhance **automation, security, and release cycles**.  
 
 ---
